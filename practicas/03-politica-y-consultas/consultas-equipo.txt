@@ -1,0 +1,5 @@
+Consultas que han llegado esta semana al equipo (datos inventados)
+
+1. Recepción (mañana): quiere pegar la lista de citas de mañana con el nombre, la hora y el motivo de cada visita, y pedir un resumen.
+2. Administración y facturación: quiere pedir un resumen de las normas de facturación y de los plazos de pago de la clínica.
+3. Odontología (implantes): quiere pedir que le expliquen en lenguaje sencillo el plan de tratamiento de Paciente 07 (diagnóstico, radiografía y fechas) para enviárselo por correo.

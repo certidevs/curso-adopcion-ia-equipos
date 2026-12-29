@@ -1,0 +1,5 @@
+Condiciones del plan gratuito de ChatGPT, según la copia que guardó Informática (datos inventados)
+
+1. Entrenamiento: lo que se escribe puede usarse para entrenar el modelo, salvo que se desactive el ajuste de entrenamiento en Controles de datos.
+2. Historial: los chats quedan guardados en la cuenta hasta que se borran.
+3. Compartir: un enlace compartido sigue abierto hasta que se retira.

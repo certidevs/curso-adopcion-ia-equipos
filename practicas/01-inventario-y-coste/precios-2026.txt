@@ -1,0 +1,12 @@
+Precios y condiciones de las herramientas de la clínica Almendra
+Vigentes desde el 1 de enero de 2026. Datos inventados para la práctica.
+
+Herramienta y plan | Precio por persona y mes | Entrena con lo que escribes | Guarda historial
+ChatGPT, plan gratuito | 0,00 € | Sí, salvo que se desactive el ajuste de entrenamiento | Sí
+ChatGPT, plan individual de pago | 20,00 € | Sí, salvo que se desactive el ajuste de entrenamiento | Sí
+Claude, plan de empresa | 30,00 € | No | Sí, en el espacio de la empresa
+Gemini, plan gratuito | 0,00 € | Sí, salvo que se desactive el ajuste de entrenamiento | Sí
+Copilot con cuenta de trabajo de Microsoft 365 | 25,00 € | No | Sí, en la cuenta de la empresa
+Software de agenda, predicción de citas | 0,00 € (incluido en la licencia) | No aplica | No aplica
+
+Precios sin IVA.

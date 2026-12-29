@@ -1,0 +1,28 @@
+# Comprueba cada cambio: enlaces, documentos que se abren, celdas con error y cifras de los ejemplos y de las soluciones.
+name: comprobar
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v7
+
+      - name: Preparar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Instalar las bibliotecas que leen Word y Excel
+        run: pip install python-docx openpyxl
+
+      - name: Comprobar documentos, enlaces y cifras
+        run: python3 comprobar.py
